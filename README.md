@@ -1,6 +1,6 @@
 # JavaScript Project
 
-JavaScript solutions to 25 Edabit challenges. Run `node --test` with Node.js 20 or later. No packages are required. The [Edabit profile](https://edabit.com/user/3GeQPTi4pSbgG2bzA) reached level 5 with 500 XP after challenge 25. Exercises 16–25 earned 320 XP across six hard and four medium challenges.
+JavaScript solutions to 33 Edabit challenges. Run `node --test` with Node.js 20 or later. No packages are required. The [Edabit profile](https://edabit.com/user/3GeQPTi4pSbgG2bzA) reached level 6 with 1,020 XP after challenge 33. Exercises 26–33 earned 520 XP across five Very Hard and three Hard challenges.
 
 Each file exports one function for testing. In the Edabit editor use the function only, without the CommonJS export.
 
@@ -31,6 +31,13 @@ Each file exports one function for testing. In the Edabit editor use the functio
 | 23 | [Find Number of Digits in Number](https://edabit.com/challenge/yFJzLfYghz7ZtsyAN) | Medium | [num_of_digits](solutions/23-num_of_digits.js) |
 | 24 | [Numbers in Strings](https://edabit.com/challenge/eCPim4XcssdZdvs32) | Hard | [numInStr](solutions/24-numInStr.js) |
 | 25 | [Positive Dominant](https://edabit.com/challenge/7pkKPYtTJzpxRMckZ) | Hard | [isPositiveDominant](solutions/25-isPositiveDominant.js) |
+| 26 | [Image Manipulation: Invert (Part 1)](https://edabit.com/challenge/6YfWWLSQyPJwz2Srg) | Very Hard | [invert](solutions/26-invert.js) |
+| 27 | [How Many Days Between Two Dates](https://edabit.com/challenge/3hdXjfJozQySRC3gE) | Hard | [getDays](solutions/27-getDays.js) |
+| 28 | [Get Notes Distribution](https://edabit.com/challenge/WyEL2YcemhrS4waEE) | Very Hard | [getNotesDistribution](solutions/28-getNotesDistribution.js) |
+| 29 | [Mutations Only: Zeroes to the End](https://edabit.com/challenge/XR4suWJok9wdaNJ5j) | Very Hard | [zeroesToEnd](solutions/29-zeroesToEnd.js) |
+| 30 | [Case and Index Inverter](https://edabit.com/challenge/TYcMysG6yy4RKEQPP) | Hard | [invert](solutions/30-invert.js) |
+| 31 | [Headline Hash Tags](https://edabit.com/challenge/ABiF6EsqRYMvogcgp) | Very Hard | [getHashTags](solutions/31-getHashTags.js) |
+| 32 | [All Pairs that Sum to Target](https://edabit.com/challenge/KYeCAfYxsvomapQg2) | Very Hard | [allPairs](solutions/32-allPairs.js) |
+| 33 | [Calculate the Total Price of Groceries](https://edabit.com/challenge/jRSST87NjECBzbwzL) | Hard | [getTotalPrice](solutions/33-getTotalPrice.js) |
 
 The worksheet title for exercise 8 asks for the last element alone. Its link asks for both endpoints. [Exercise 08b](solutions/08b-getLastItem.js) covers the worksheet title.
-

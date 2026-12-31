@@ -172,3 +172,54 @@ test('25 Positive Dominant', () => {
   assert.equal(solve([2, 3, -1]), true);
 });
 
+
+test('26 Image Manipulation: Invert (Part 1)', () => {
+  const solve = require('./solutions/26-invert.js');
+  assert.deepEqual(solve([[[-1, 255, 300], [0, 100, 20]]]), [[[255, 0, 0], [255, 155, 235]]]);
+  assert.deepEqual(solve([]), []);
+});
+
+test('27 How Many Days Between Two Dates', () => {
+  const solve = require('./solutions/27-getDays.js');
+  assert.equal(solve(new Date(2024, 1, 28), new Date(2024, 2, 1)), 2);
+  assert.equal(solve(new Date(2025, 11, 31), new Date(2026, 0, 1)), 1);
+});
+
+test('28 Get Notes Distribution', () => {
+  const solve = require('./solutions/28-getNotesDistribution.js');
+  assert.deepEqual(solve([{ notes: [1, 2, 6] }, { notes: [2, 5, 0, 1.5] }]), {1: 1, 2: 2, 5: 1});
+  assert.deepEqual(solve([]), {});
+});
+
+test('29 Mutations Only: Zeroes to the End', () => {
+  const solve = require('./solutions/29-zeroesToEnd.js');
+  const values = [0, 4, 0, -1, 4];
+  assert.strictEqual(solve(values), values);
+  assert.deepEqual(values, [4, -1, 4, 0, 0]);
+});
+
+test('30 Case and Index Inverter', () => {
+  const solve = require('./solutions/30-invert.js');
+  assert.equal(solve('aB CD'), 'dc bA');
+  assert.equal(solve('step on NO PETS'), 'step on NO PETS');
+});
+
+test('31 Headline Hash Tags', () => {
+  const solve = require('./solutions/31-getHashTags.js');
+  assert.deepEqual(solve('Four, five cats sleep!'), ['#sleep', '#four', '#five']);
+  assert.deepEqual(solve('One Day'), ['#one', '#day']);
+});
+
+test('32 All Pairs that Sum to Target', () => {
+  const solve = require('./solutions/32-allPairs.js');
+  assert.deepEqual(solve([4, 5, 1, 3, 6, 8], 9), [[1, 8], [3, 6], [4, 5]]);
+  assert.deepEqual(solve([3], 6), []);
+  assert.deepEqual(solve([3, 3], 6), [[3, 3]]);
+});
+
+test('33 Calculate the Total Price of Groceries', () => {
+  const solve = require('./solutions/33-getTotalPrice.js');
+  assert.equal(solve([{ quantity: 1, price: 0.1 }, { quantity: 1, price: 0.2 }]), 0.3);
+  assert.equal(solve([{ quantity: 12, price: 0.1 }]), 1.2);
+  assert.equal(solve([]), 0);
+});
