@@ -1,6 +1,6 @@
 # JavaScript Project
 
-JavaScript solutions to 15 Edabit challenges. Run `node --test` with Node.js 20 or later. No packages are required. Local test results are separate from Edabit XP.
+JavaScript solutions to 25 Edabit challenges. Run `node --test` with Node.js 20 or later. No packages are required. The [Edabit profile](https://edabit.com/user/3GeQPTi4pSbgG2bzA) reached level 5 with 500 XP after challenge 25. Exercises 16–25 earned 320 XP across six hard and four medium challenges.
 
 Each file exports one function for testing. In the Edabit editor use the function only, without the CommonJS export.
 
@@ -21,5 +21,16 @@ Each file exports one function for testing. In the Edabit editor use the functio
 | 13 | [Reverse an Array](https://edabit.com/challenge/kJQYTCCWSnzhXG9dn) | Very Easy | [reverse](solutions/13-reverse.js) |
 | 14 | [Remove Duplicates from an Array](https://edabit.com/challenge/Wd7WKqm95jhcAGATG) | Medium | [removeDups](solutions/14-removeDups.js) |
 | 15 | [Find the Largest Even Number](https://edabit.com/challenge/DX898Gd3L6QXAWMSf) | Medium | [largestEven](solutions/15-largestEven.js) |
+| 16 | [Tower of Hanoi](https://edabit.com/challenge/3ZtykTsx3GSoPHyBb) | Hard | [towerHanoi](solutions/16-towerHanoi.js) |
+| 17 | [How Much is True?](https://edabit.com/challenge/GLbuMfTtDWwDv2F73) | Medium | [countTrue](solutions/17-countTrue.js) |
+| 18 | [Number of Boomerangs](https://edabit.com/challenge/b7iHQDw72zzkmgCun) | Hard | [countBoomerangs](solutions/18-countBoomerangs.js) |
+| 19 | [A Redundant Function](https://edabit.com/challenge/hzxN9bAebBPNqdQto) | Medium | [redundant](solutions/19-redundant.js) |
+| 20 | [Oddish vs. Evenish](https://edabit.com/challenge/r6TSNwkLZ2DgsoKiH) | Hard | [oddishOrEvenish](solutions/20-oddishOrEvenish.js) |
+| 21 | [Right Shift by Division](https://edabit.com/challenge/ALGbgMWLuEdrh22fB) | Medium | [shiftToRight](solutions/21-shiftToRight.js) |
+| 22 | [Length of a Nested Array](https://edabit.com/challenge/yXSTvCNen2DQHyrh6) | Hard | [getLength](solutions/22-getLength.js) |
+| 23 | [Find Number of Digits in Number](https://edabit.com/challenge/yFJzLfYghz7ZtsyAN) | Medium | [num_of_digits](solutions/23-num_of_digits.js) |
+| 24 | [Numbers in Strings](https://edabit.com/challenge/eCPim4XcssdZdvs32) | Hard | [numInStr](solutions/24-numInStr.js) |
+| 25 | [Positive Dominant](https://edabit.com/challenge/7pkKPYtTJzpxRMckZ) | Hard | [isPositiveDominant](solutions/25-isPositiveDominant.js) |
 
 The worksheet title for exercise 8 asks for the last element alone. Its link asks for both endpoints. [Exercise 08b](solutions/08b-getLastItem.js) covers the worksheet title.
+

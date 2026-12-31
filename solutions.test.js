@@ -104,3 +104,71 @@ test('08b Return the Last Element in an Array', () => {
   assert.deepEqual(solve([1,2,3]), 3);
   assert.deepEqual(solve(["a",false]), false);
 });
+
+test('16 Tower of Hanoi', () => {
+  const solve = require('./solutions/16-towerHanoi.js');
+  assert.equal(solve(0), 0);
+  assert.equal(solve(3), 7);
+  assert.equal(solve(10), 1023);
+});
+
+test('17 How Much is True?', () => {
+  const solve = require('./solutions/17-countTrue.js');
+  assert.equal(solve([]), 0);
+  assert.equal(solve([true, false, true]), 2);
+});
+
+test('18 Number of Boomerangs', () => {
+  const solve = require('./solutions/18-countBoomerangs.js');
+  assert.equal(solve([2, 1, 2, 1, 2]), 3);
+  assert.equal(solve([1, 1, 1]), 0);
+  assert.equal(solve([]), 0);
+});
+
+test('19 A Redundant Function', () => {
+  const solve = require('./solutions/19-redundant.js');
+  assert.equal(solve('pear')(), 'pear');
+  assert.equal(solve('')(), '');
+});
+
+test('20 Oddish vs. Evenish', () => {
+  const solve = require('./solutions/20-oddishOrEvenish.js');
+  assert.equal(solve(121), 'Evenish');
+  assert.equal(solve(12), 'Oddish');
+});
+
+test('21 Right Shift by Division', () => {
+  const solve = require('./solutions/21-shiftToRight.js');
+  assert.equal(solve(-5, 1), -3);
+  assert.equal(solve(80, 3), 10);
+  assert.equal(solve(7, 0), 7);
+});
+
+test('22 Length of a Nested Array', () => {
+  const solve = require('./solutions/22-getLength.js');
+  assert.equal(solve([1, [2, [3]], []]), 3);
+  assert.equal(solve([[], []]), 0);
+});
+
+test('23 Find Number of Digits in Number', () => {
+  const solve = require('./solutions/23-num_of_digits.js');
+  assert.equal(solve(0), 1);
+  assert.equal(solve(-1234), 4);
+  assert.equal(solve(1000), 4);
+});
+
+test('24 Numbers in Strings', () => {
+  const solve = require('./solutions/24-numInStr.js');
+  assert.deepEqual(solve(['a 1', ' ', '0', 'abc']), ['a 1', '0']);
+  assert.deepEqual(solve(['abc', '']), []);
+
+});
+
+test('25 Positive Dominant', () => {
+  const solve = require('./solutions/25-isPositiveDominant.js');
+  assert.equal(solve([1, 1, 1, -3, -4]), false);
+  assert.equal(solve([5, 0]), true);
+  assert.equal(solve([-1, 1, 0]), false);
+  assert.equal(solve([2, 3, -1]), true);
+});
+
