@@ -223,3 +223,95 @@ test('33 Calculate the Total Price of Groceries', () => {
   assert.equal(solve([{ quantity: 12, price: 0.1 }]), 1.2);
   assert.equal(solve([]), 0);
 });
+
+test('34 Track the Robot (Part 2)', () => {
+  const solve = require('./solutions/34-trackRobot.js');
+  assert.deepEqual(solve(20, 30, 10, 40), [-10, 10]);
+  assert.deepEqual(solve(3, 2, 1, 4, 5), [-2, 7]);
+});
+
+test('35 Shuffled Properly?', () => {
+  const solve = require('./solutions/35-isShuffledWell.js');
+  assert.equal(solve([1, 3, 5, 7, 9, 2, 4, 6, 8, 10]), true);
+  assert.equal(solve([5, 2, 3, 4]), false);
+  assert.equal(solve([5, 4, 3]), false);
+});
+
+test('36 Even vs. Odds', () => {
+  const solve = require('./solutions/36-availableSpots.js');
+  assert.equal(solve([0, 4, 6], 1), 0);
+  assert.equal(solve([2, -3, 2, 4], 1), 2);
+});
+
+test('37 Reverse the Odd Length Words', () => {
+  const solve = require('./solutions/37-reverseOdd.js');
+  assert.equal(solve('one four seven'), 'eno four neves');
+  assert.equal(solve('go home'), 'go home');
+});
+
+test('38 Find the Lowest Neighbor of a 2D Array Element', () => {
+  const solve = require('./solutions/38-lowestElement.js');
+  const grid = [[2, 4, 6], [5, 1, 3], [9, 8, -2]];
+  assert.equal(solve(grid, 0, 0), 1);
+  assert.equal(solve(grid, 2, 2), -2);
+});
+
+test('39 Ungroup Data in an Object', () => {
+  const solve = require('./solutions/39-ungroupStudents.js');
+  assert.deepEqual(solve([{teacher: 'A', data: [{age: 3}, {age: 4}]}]),
+    [{teacher: 'A', age: 3}, {teacher: 'A', age: 4}]);
+  assert.deepEqual(solve([{teacher: 'B', data: []}]), []);
+});
+
+test('40 Validating a Set in the Set Game', () => {
+  const solve = require('./solutions/40-isSet.js');
+  const cards = [1, 2, 3].map(number => ({number, color: 'red', shade: 'full', shape: 'oval'}));
+  assert.equal(solve(cards), true);
+  cards[0].color = 'green';
+  assert.equal(solve(cards), false);
+});
+
+test('41 Pandigital Numbers', () => {
+  const solve = require('./solutions/41-isPandigital.js');
+  assert.equal(solve(10234567890), true);
+  assert.equal(solve(1234567899), false);
+});
+
+test('42 Rearrange the Sentence', () => {
+  const solve = require('./solutions/42-rearrange.js');
+  assert.equal(solve('is2 Thi1s T4est 3a'), 'This is a Test');
+  assert.equal(solve(' '), '');
+});
+
+test('43 Does the Triangle Fit into the Triangular Hole?', () => {
+  const solve = require('./solutions/43-doesTriangleFit.js');
+  assert.equal(solve([3, 4, 5], [5, 3, 4]), true);
+  assert.equal(solve([1, 2, 3], [3, 4, 5]), false);
+  assert.equal(solve([4, 4, 4], [2, 2, 2]), false);
+});
+
+test('44 Amount of Unique Fractions', () => {
+  const solve = require('./solutions/44-uniqueFract.js');
+  assert.equal(solve(), 13.5);
+});
+
+test('45 Frequency Distribution', () => {
+  const solve = require('./solutions/45-getFrequencies.js');
+  assert.deepEqual(solve(['a', 'a', 'b']), {a: 2, b: 1});
+  assert.deepEqual(solve([]), {});
+});
+
+test('46 Mastermind', () => {
+  const solve = require('./solutions/46-guessScore.js');
+  assert.deepEqual(solve('1123', '1211'), {black: 1, white: 2});
+  assert.deepEqual(solve('1111', '1111'), {black: 4, white: 0});
+});
+
+test('47 Regular Expression Matching', () => {
+  const solve = require('./solutions/47-isMatch.js');
+  assert.equal(solve('', 'a*b*'), true);
+  assert.equal(solve('aab', 'c*a*b'), true);
+  assert.equal(solve('aa', 'a'), false);
+  assert.equal(solve('abc', '.*c'), true);
+  assert.equal(solve('abc', '.*d'), false);
+});
